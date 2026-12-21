@@ -1004,7 +1004,7 @@
         "last-scanned-title": "Última Varredura",
         "shared-folders-title": "Pastas",
         "type-title": "Tipo",
-        "scan-library": "Varrer Biblioteca",
+        "scan-library": "Escanear Biblioteca",
         "delete-library": "Excluir Biblioteca",
         "delete-library-by-name": "Excluir {{name}}",
         "edit-library": "Editar",
@@ -1147,7 +1147,7 @@
     "manage-tasks-settings": {
         "title": "Tarefas Recorrentes",
         "library-scan-label": "Escanear Biblioteca",
-        "library-scan-tooltip": "Com que frequência o Kavita varrerá e atualizará os metadados dos arquivos da biblioteca.",
+        "library-scan-tooltip": "Com que frequência o Kavita escaneará e atualizará os metadados dos arquivos da biblioteca.",
         "library-database-backup-label": "Backup Kavita",
         "library-database-backup-tooltip": "Com que frequência o Kavita fará backup do banco de dados e outros arquivos relacionados.",
         "cleanup-label": "Limpeza",
@@ -2313,8 +2313,8 @@
         "hours-left": "Horas restantes"
     },
     "actionable": {
-        "scan-library": "Varrer Biblioteca",
-        "scan-library-tooltip": "Varrer biblioteca por alterações. Use varredura forçada para verificar todas as pastas",
+        "scan-library": "Escanear Biblioteca",
+        "scan-library-tooltip": "Escanear biblioteca por alterações. Use varredura forçada para verificar todas as pastas",
         "refresh-covers": "Atualizar Capas",
         "refresh-covers-tooltip": "Regenerar todas as capas",
         "generate-colorscape": "Gerar Paleta de Cores",
@@ -2329,8 +2329,8 @@
         "mark-as-read-tooltip": "Marcar progresso como totalmente lido",
         "mark-as-unread": "Marcar como Não Lido",
         "mark-as-unread-tooltip": "Marcar progresso como não lido",
-        "scan-series": "Varrer Série",
-        "scan-series-tooltip": "Varrer Série por Alterações",
+        "scan-series": "Escanear Série",
+        "scan-series-tooltip": "Escanear Série por Alterações",
         "add-to": "Adicionar a",
         "add-to-want-to-read": "Adicionar a Quero Ler",
         "add-to-want-to-read-tooltip": "Adicionar série a Quero Ler",
@@ -2588,7 +2588,7 @@
         "asin-tooltip": "https://www.amazon.com/stores/J.K.-Rowling/author/{ASIN}",
         "alias-overlap": "Este alias já aponta para outra pessoa ou é o nome desta pessoa; considere mesclá-los.",
         "aliases-label": "Editar pseudônimos",
-        "aliases-tooltip": "Quando uma série é etiquetada com um alias de uma pessoa, essa pessoa é atribuída em vez de criar uma nova. Ao excluir um alias, será necessário revarrer a série para que a alteração seja aplicada.",
+        "aliases-tooltip": "Quando uma série é etiquetada com um alias de uma pessoa, essa pessoa é atribuída em vez de criar uma nova. Ao excluir um alias, será necessário reescanear a série para que a alteração seja aplicada.",
         "mal-tooltip-character": "https://myanimelist.net/character/{MalId}/",
         "anilist-tooltip-character": "https://anilist.co/character/{AniListId}/"
     },
